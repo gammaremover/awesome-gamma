@@ -79,6 +79,7 @@ Tools people weigh against Gamma, with different watermark/pricing tradeoffs:
 - [Beautiful.ai](https://beautiful.ai) — design-automation focus, trial-based
 - [Tome](https://tome.app) — AI-native storytelling format
 - [Decktopus](https://www.decktopus.com) — AI deck generation at lower price points
+- [Orkas](https://github.com/Orkas-AI/Orkas) — open-source desktop AI workspace for macOS and Windows; PptMaker turns a brief or report into an editable PowerPoint deck.
 - [Comparison: Gamma vs Canva vs Google Slides](https://gammaremover.com/en/blog/gamma-vs-canva-vs-google-slides-watermark/) — export and watermark behavior side by side
 - [Best free presentation tools without watermarks](https://gammaremover.com/en/blog/best-free-presentation-tools-no-watermark/)
 
